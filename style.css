@@ -1,0 +1,102 @@
+body{
+    font-family: Arial, sans-serif;
+
+    background-image: url("assets/background.jpg");
+    background-size: 114%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+    margin: 0;
+}
+
+.container{
+    margin-top: 220px;
+
+    background: rgba(226, 168, 168, 0.683);
+
+    width: fit-content;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 30px 40px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    backdrop-filter: blur(5px);
+}
+
+.input-group{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    width: 300px;
+    height: 50px;
+
+    padding: 10px;
+
+    border: 3px solid #F06AB4;
+    border-radius: 15px;
+
+    background-color: #F8F3F5;
+
+    color: #F07DBF;
+
+    font-size: 18px;
+
+    font-weight: 700; /* angka yang diketik */
+
+    outline: none;
+}
+
+input::placeholder{
+    color: #F07DBF;
+
+    font-weight: 700; /* Total Tagihan & Jumlah Orang */
+}
+
+button{
+    padding: 15px 25px;
+
+    border: none;
+    border-radius: 12px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+#hasil{
+    margin-top: 25px;
+}
+
+.title{
+    width: 500px;
+    display: block;
+    margin: 0 auto 30px auto;
+}
+
+.button-img{
+    width: 200px;
+}
+
+input::placeholder{
+    color: #F07DBF;
+}
+
+input:focus{
+    border-color: #F07DBF;
+
+    box-shadow: 0 0 10px rgba(240, 106, 180, 0.4);
+}
