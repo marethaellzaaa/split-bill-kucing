@@ -1,25 +1,23 @@
 body{
     font-family: Arial, sans-serif;
 
-    background-image: url("assets/background.jpg");
-    background-size: 114%;
+    background-image: url("assets/background.png");
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     min-height: 100vh;
-
     margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .container{
-    margin-top: 220px;
-
     background: rgba(226, 168, 168, 0.683);
 
     width: fit-content;
-
-    margin-left: auto;
-    margin-right: auto;
 
     padding: 30px 40px;
 
@@ -99,4 +97,34 @@ input:focus{
     border-color: #F07DBF;
 
     box-shadow: 0 0 10px rgba(240, 106, 180, 0.4);
+}
+
+@media (max-width: 768px){
+
+    .container{
+        width: min(90%, 700px);
+        padding: 20px;
+    }
+
+    .title{
+        width: min(100%, 500px);
+    }
+
+    .input-group{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input{
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .button-img{
+        width: 180px;
+    }
+
+    #hasil{
+        font-size: 24px;
+    }
 }
